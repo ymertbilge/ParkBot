@@ -53,11 +53,7 @@ Tarayıcıda açın: **http://localhost:3001**
 
 ## 👥 Test Kullanıcıları
 
-```
-Kullanıcı: user@test.com / Test123!
-Otopark Sahibi: owner@test.com / Test123!
-Admin: admin@test.com / Test123!
-```
+Geliştirme ortamında test kullanıcıları oluşturmanız gerekmektedir. Farklı roller için (kullanıcı, otopark sahibi, admin) kayıt olup test edebilirsiniz.
 
 ## 📚 Dokümantasyon
 

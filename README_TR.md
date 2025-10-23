@@ -33,7 +33,7 @@
 
 1. **Klonlama**
 ```bash
-git clone https://github.com/ymertbilge/parkbot.git
+git clone https://github.com/ymertbilge/ParkBot.git
 cd parkbot
 ```
 
@@ -77,13 +77,7 @@ npm run dev
 
 ## 🧪 Test
 
-Test kullanıcıları ile hızlıca deneyin:
-
-| Rol | Email | Şifre |
-|-----|-------|-------|
-| Kullanıcı | user@test.com | Test123! |
-| Otopark Sahibi | owner@test.com | Test123! |
-| Admin | admin@test.com | Test123! |
+Geliştirme ortamında farklı roller için (kullanıcı, otopark sahibi, admin) kayıt olarak uygulamayı test edebilirsiniz.
 
 ## 🛠️ Teknolojiler
 
@@ -103,9 +97,8 @@ Test kullanıcıları ile hızlıca deneyin:
 
 ## 📞 İletişim
 
-- 🌐 Website: https://parkbot.com.tr
-- 📧 Email: info@parkbot.com.tr
 - 💬 GitHub: Issues & Discussions
+- 📧 Email: [Buraya email adresinizi ekleyin]
 
 ## 📄 Lisans
 

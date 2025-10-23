@@ -6,7 +6,7 @@ services:
     container_name: parkbot-postgres
     environment:
       POSTGRES_USER: parkbot
-      POSTGRES_PASSWORD: parkbot123
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-changeme}
       POSTGRES_DB: parkbot
     ports:
       - "5432:5432"
@@ -34,7 +34,7 @@ services:
     environment:
       NODE_ENV: development
       PORT: 3000
-      DATABASE_URL: postgresql://parkbot:parkbot123@postgres:5432/parkbot
+      DATABASE_URL: postgresql://parkbot:${DB_PASSWORD:-changeme}@postgres:5432/parkbot
       REDIS_URL: redis://redis:6379
     ports:
       - "3000:3000"

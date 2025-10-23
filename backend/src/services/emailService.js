@@ -277,7 +277,7 @@ class EmailService {
               <a href="${config.app.url}/search" class="button">Hemen Otopark Ara</a>
             </div>
 
-            <p>Herhangi bir sorunuz olursa destek@parkbot.com.tr adresinden bize ulaşabilirsiniz.</p>
+            <p>Herhangi bir sorunuz olursa ${config.support.supportEmail} adresinden bize ulaşabilirsiniz.</p>
             <p>İyi günler dileriz!</p>
             <p>ParkBot Ekibi</p>
           </div>

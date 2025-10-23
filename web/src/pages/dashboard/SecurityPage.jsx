@@ -191,16 +191,13 @@ const SecurityPage = () => {
       setLoading(true);
       
       // Generate 2FA secret
-      // const response = await api.post('/auth/2fa/enable');
-      // const { secret, qrCodeUrl } = response.data.data;
+      const response = await api.post('/auth/2fa/enable');
+      const { secret, qrCodeUrl } = response.data.data;
       
-      // Mock
-      const mockSecret = 'JBSWY3DPEHPK3PXP';
-      const mockQrData = `otpauth://totp/ParkBot:${user?.email}?secret=${mockSecret}&issuer=ParkBot`;
+      const otpUrl = `otpauth://totp/ParkBot:${user?.email}?secret=${secret}&issuer=ParkBot`;
+      const qrUrl = await QRCode.toDataURL(otpUrl);
       
-      const qrUrl = await QRCode.toDataURL(mockQrData);
-      
-      setTwoFactorSecret(mockSecret);
+      setTwoFactorSecret(secret);
       setQrCodeUrl(qrUrl);
       setTwoFactorDialogOpen(true);
     } catch (error) {
