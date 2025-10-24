@@ -92,6 +92,4 @@ MIT License - Detaylar için [LICENSE](LICENSE) dosyasına bakın.
 
 ---
 
-**© 2025 ParkBot. Tüm hakları saklıdır.**
-
-Made with ❤️ in Turkey
+**© 2025 ParkBot. Tüm hakları saklıdır.**
